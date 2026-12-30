@@ -3,30 +3,30 @@
 class Whaledoc < Formula
   desc "Official command-line interface for WhaleDoc"
   homepage "https://whaledoc.io"
-  version "0.3.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/whaledoc/whaledoc-cli/releases/download/v0.3.0/whaledoc-macos-arm64.tar.gz"
-      sha256 "e3f1a16c50c0cba5084b63229a9ed96ee4f5bea414984bed279a644dea007334"
+      url "https://github.com/whaledoc/whaledoc-cli/releases/download/v0.4.0/whaledoc-macos-arm64.tar.gz"
+      sha256 "46d874527d5146f2b7f2fbe9a5a5bf1fe0c7bdec06beb28674df107bc10dcbf7"
     end
 
     on_intel do
-      url "https://github.com/whaledoc/whaledoc-cli/releases/download/v0.3.0/whaledoc-macos-x64.tar.gz"
-      sha256 "28f51e34bfa7cc8041684a15ef519fe55fb9fdaaec1800b9e333e7ac440367af"
+      url "https://github.com/whaledoc/whaledoc-cli/releases/download/v0.4.0/whaledoc-macos-x64.tar.gz"
+      sha256 "874ef0caca38a175830cf8c4af26b67bffe5b03f3005605c25ef56b03af8facb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/whaledoc/whaledoc-cli/releases/download/v0.3.0/whaledoc-linux-arm64.tar.gz"
-      sha256 "0aff4e6cc11f6600e065102d6c7d00e12a3884d590564296d3ef1dcd4b52273c"
+      url "https://github.com/whaledoc/whaledoc-cli/releases/download/v0.4.0/whaledoc-linux-arm64.tar.gz"
+      sha256 "e5ca10e4a81400e8d73bec4ba4c6c0450c7da4a5ad0be3c5100f2fc502ea30c5"
     end
 
     on_intel do
-      url "https://github.com/whaledoc/whaledoc-cli/releases/download/v0.3.0/whaledoc-linux-x64.tar.gz"
-      sha256 "eab44e9b294ee5e45cbfaaada6c659d4087f39d4fecdb09baa920bb246dcfbe1"
+      url "https://github.com/whaledoc/whaledoc-cli/releases/download/v0.4.0/whaledoc-linux-x64.tar.gz"
+      sha256 "ffd5c32affb1c38a1e232bdf73ee36cc3721487c6b2215ff7fc819103ba426cb"
     end
   end
 
